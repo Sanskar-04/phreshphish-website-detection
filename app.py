@@ -12,9 +12,9 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-# Compatibility fix for ANN models serialized with a different NumPy version.
-# Some NumPy versions pickle MT19937 as a class object, while others expect
-# its string name. Normalize both forms before loading the saved model.
+                                                                             
+                                                                           
+                                                                       
 def _install_numpy_pickle_compatibility():
     import numpy.random._pickle as np_pickle
 
@@ -211,7 +211,7 @@ uploaded_qr = st.file_uploader(
 )
 
 if uploaded_qr is not None:
-    # Clear old output before processing a newly uploaded QR image.
+                                                                   
     current_upload_id = (uploaded_qr.name, len(uploaded_qr.getvalue()))
     if st.session_state.get("processed_upload_id") != current_upload_id:
         st.session_state.pop("scan_result", None)
@@ -253,11 +253,7 @@ if st.session_state.get("scan_result"):
         ("Special character count", feature_values["special_char_count"]),
         ("URL length", feature_values["url_length"]),
     ]
-    # Keep the Value column a consistent string dtype so Streamlit/PyArrow
-    # can serialize the table when some indicators are text and others numeric.
-    indicators_df = pd.DataFrame(indicators, columns=["Indicator", "Value"])
-    indicators_df["Value"] = indicators_df["Value"].astype(str)
-    st.dataframe(indicators_df, hide_index=True, use_container_width=True)
+    st.dataframe(pd.DataFrame(indicators, columns=["Indicator", "Value"]), hide_index=True, use_container_width=True)
 
 st.divider()
 st.markdown("## Model Evaluation Results")

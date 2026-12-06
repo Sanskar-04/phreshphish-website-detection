@@ -253,7 +253,11 @@ if st.session_state.get("scan_result"):
         ("Special character count", feature_values["special_char_count"]),
         ("URL length", feature_values["url_length"]),
     ]
-    st.dataframe(pd.DataFrame(indicators, columns=["Indicator", "Value"]), hide_index=True, use_container_width=True)
+    # Keep the Value column a consistent string dtype so Streamlit/PyArrow
+    # can serialize the table when some indicators are text and others numeric.
+    indicators_df = pd.DataFrame(indicators, columns=["Indicator", "Value"])
+    indicators_df["Value"] = indicators_df["Value"].astype(str)
+    st.dataframe(indicators_df, hide_index=True, use_container_width=True)
 
 st.divider()
 st.markdown("## Model Evaluation Results")

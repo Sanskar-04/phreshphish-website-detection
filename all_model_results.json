@@ -1,0 +1,765 @@
+{
+  "Gaussian_Naive_Bayes": {
+    "URL ANALYSIS (28 FEATURES)": {
+      "feature_count": 28,
+      "accuracy": 0.6867847789709072,
+      "precision": 0.9548799675176369,
+      "recall": 0.31532724377775917,
+      "f1_score": 0.4740953532909989,
+      "roc_auc": 0.9189834517166711,
+      "confusion_matrix": [
+        [
+          72709,
+          889
+        ],
+        [
+          40851,
+          18814
+        ]
+      ]
+    },
+    "HTML ANALYSIS (43 FEATURES)": {
+      "feature_count": 43,
+      "accuracy": 0.5837704389065231,
+      "precision": 0.5188191087714893,
+      "recall": 0.9696304366043744,
+      "f1_score": 0.6759554605255471,
+      "roc_auc": 0.8446580343155159,
+      "confusion_matrix": [
+        [
+          19942,
+          53656
+        ],
+        [
+          1812,
+          57853
+        ]
+      ]
+    },
+    "HYBRID ANALYSIS (71 FEATURES)": {
+      "feature_count": 71,
+      "accuracy": 0.5986657962074995,
+      "precision": 0.5282561796109405,
+      "recall": 0.9685242604542026,
+      "f1_score": 0.6836392459348031,
+      "roc_auc": 0.8759096460669137,
+      "confusion_matrix": [
+        [
+          21993,
+          51605
+        ],
+        [
+          1878,
+          57787
+        ]
+      ]
+    }
+  },
+  "Linear_SVM": {
+    "URL ANALYSIS (28 FEATURES)": {
+      "feature_count": 28,
+      "accuracy": 0.8897143243060714,
+      "precision": 0.8711946113715908,
+      "recall": 0.8844381127964468,
+      "f1_score": 0.8777664113376082,
+      "roc_auc": 0.9510661060072793,
+      "confusion_matrix": [
+        [
+          65796,
+          7802
+        ],
+        [
+          6895,
+          52770
+        ]
+      ]
+    },
+    "HTML ANALYSIS (43 FEATURES)": {
+      "feature_count": 43,
+      "accuracy": 0.8277766521840271,
+      "precision": 0.7643424917919475,
+      "recall": 0.8896170284086148,
+      "f1_score": 0.8222354754509755,
+      "roc_auc": 0.8939904698613381,
+      "confusion_matrix": [
+        [
+          57233,
+          16365
+        ],
+        [
+          6586,
+          53079
+        ]
+      ]
+    },
+    "HYBRID ANALYSIS (71 FEATURES)": {
+      "feature_count": 71,
+      "accuracy": 0.8972257866024328,
+      "precision": 0.874871560680443,
+      "recall": 0.8990362859297746,
+      "f1_score": 0.8867893335978443,
+      "roc_auc": 0.960815616614761,
+      "confusion_matrix": [
+        [
+          65926,
+          7672
+        ],
+        [
+          6024,
+          53641
+        ]
+      ]
+    }
+  },
+  "XGBoost": {
+    "URL ANALYSIS (28 FEATURES)": {
+      "algorithm": "XGBoost",
+      "feature_count": 28,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener"
+      ],
+      "accuracy": 0.9546685876800012,
+      "precision": 0.9540097534543485,
+      "recall": 0.9442721863739211,
+      "f1_score": 0.9491159946429023,
+      "roc_auc": 0.9905966655994397,
+      "confusion_matrix": [
+        [
+          70882,
+          2716
+        ],
+        [
+          3325,
+          56340
+        ]
+      ]
+    },
+    "HTML ANALYSIS (43 FEATURES)": {
+      "algorithm": "XGBoost",
+      "feature_count": 43,
+      "feature_names": [
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "accuracy": 0.961684788726053,
+      "precision": 0.9655919851171682,
+      "recall": 0.9482108438783207,
+      "f1_score": 0.9568224868082803,
+      "roc_auc": 0.99259065649219,
+      "confusion_matrix": [
+        [
+          71582,
+          2016
+        ],
+        [
+          3090,
+          56575
+        ]
+      ]
+    },
+    "HYBRID ANALYSIS (71 FEATURES)": {
+      "algorithm": "XGBoost",
+      "feature_count": 71,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener",
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "accuracy": 0.9807148270712801,
+      "precision": 0.9838477313943832,
+      "recall": 0.9728986843207911,
+      "f1_score": 0.9783425749582862,
+      "roc_auc": 0.9978367900269609,
+      "confusion_matrix": [
+        [
+          72645,
+          953
+        ],
+        [
+          1617,
+          58048
+        ]
+      ]
+    }
+  },
+  "CatBoost": {
+    "URL ANALYSIS (28 FEATURES)": {
+      "algorithm": "CatBoost",
+      "feature_count": 28,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener"
+      ],
+      "accuracy": 0.9522598170534957,
+      "precision": 0.951483119039149,
+      "recall": 0.941372664040895,
+      "f1_score": 0.9464008896677226,
+      "roc_auc": 0.9894926372555654,
+      "confusion_matrix": [
+        [
+          70734,
+          2864
+        ],
+        [
+          3498,
+          56167
+        ]
+      ]
+    },
+    "HTML ANALYSIS (43 FEATURES)": {
+      "algorithm": "CatBoost",
+      "feature_count": 43,
+      "feature_names": [
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "accuracy": 0.952980197053946,
+      "precision": 0.9560820621444799,
+      "recall": 0.9380708958350792,
+      "f1_score": 0.9469908464883339,
+      "roc_auc": 0.9898028038041605,
+      "confusion_matrix": [
+        [
+          71027,
+          2571
+        ],
+        [
+          3695,
+          55970
+        ]
+      ]
+    },
+    "HYBRID ANALYSIS (71 FEATURES)": {
+      "algorithm": "CatBoost",
+      "feature_count": 71,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener",
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "accuracy": 0.9780884416529719,
+      "precision": 0.9814528855780489,
+      "recall": 0.9693790329338808,
+      "f1_score": 0.9753785962427063,
+      "roc_auc": 0.9971197900470897,
+      "confusion_matrix": [
+        [
+          72505,
+          1093
+        ],
+        [
+          1827,
+          57838
+        ]
+      ]
+    }
+  },
+  "ANN": {
+    "URL": {
+      "algorithm": "Artificial Neural Network (ANN)",
+      "experiment": "URL",
+      "feature_count": 28,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener"
+      ],
+      "records": 666315,
+      "train_test_split": "80/20",
+      "accuracy": 0.953633041429354,
+      "precision": 0.9555101345597002,
+      "recall": 0.9402162071566245,
+      "f1_score": 0.9478014783526927,
+      "roc_auc": 0.9899747904495171,
+      "confusion_matrix": [
+        [
+          70986,
+          2612
+        ],
+        [
+          3567,
+          56098
+        ]
+      ],
+      "epochs_completed": 20,
+      "batch_size": 256,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "device": "CPU (stable mode)"
+    },
+    "HTML": {
+      "algorithm": "Artificial Neural Network (ANN)",
+      "experiment": "HTML",
+      "feature_count": 43,
+      "feature_names": [
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "records": 666315,
+      "train_test_split": "80/20",
+      "accuracy": 0.9516595003864539,
+      "precision": 0.9514632284332852,
+      "recall": 0.9399815637308304,
+      "f1_score": 0.9456875474243318,
+      "roc_auc": 0.9878136792076277,
+      "confusion_matrix": [
+        [
+          70737,
+          2861
+        ],
+        [
+          3581,
+          56084
+        ]
+      ],
+      "epochs_completed": 20,
+      "batch_size": 256,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "device": "CPU (stable mode)"
+    },
+    "HYBRID": {
+      "algorithm": "Artificial Neural Network (ANN)",
+      "experiment": "HYBRID",
+      "feature_count": 71,
+      "feature_names": [
+        "digit_count",
+        "dot_count",
+        "external_domain_count",
+        "has_at_symbol",
+        "has_double_slash_path",
+        "has_ip_address",
+        "hostname_digit_ratio",
+        "hostname_entropy",
+        "hostname_has_dash",
+        "hostname_length",
+        "https_flag",
+        "https_token_in_host",
+        "hyphen_count",
+        "path_length",
+        "path_segment_count",
+        "percent_encoded_count",
+        "port_present",
+        "query_length",
+        "query_param_count",
+        "special_char_count",
+        "subdomain_count",
+        "underscore_count",
+        "url_digit_ratio",
+        "url_entropy",
+        "url_length",
+        "www_present",
+        "has_punycode",
+        "is_shortener",
+        "anchor_count",
+        "button_count",
+        "comment_count",
+        "css_count",
+        "email_input_count",
+        "empty_anchor_count",
+        "external_css_count",
+        "external_link_count",
+        "external_script_count",
+        "favicon_present",
+        "form_action_external_count",
+        "form_count",
+        "fragment_present",
+        "has_login_terms",
+        "has_payment_terms",
+        "has_urgent_terms",
+        "heading_count",
+        "hidden_input_count",
+        "html_has_redirect_script",
+        "html_length",
+        "https_form_count",
+        "iframe_count",
+        "image_count",
+        "image_missing_alt_count",
+        "input_count",
+        "javascript_link_count",
+        "lang_score",
+        "link_count",
+        "list_count",
+        "mailto_count",
+        "meta_description_length",
+        "meta_keyword_count",
+        "meta_refresh_present",
+        "paragraph_count",
+        "password_input_count",
+        "script_count",
+        "suspicious_extension",
+        "suspicious_word_count",
+        "table_count",
+        "text_length",
+        "text_to_html_ratio",
+        "title_length",
+        "unique_external_hosts"
+      ],
+      "records": 666315,
+      "train_test_split": "80/20",
+      "accuracy": 0.9770153756106346,
+      "precision": 0.9788177173214225,
+      "recall": 0.969647196849074,
+      "f1_score": 0.9742108763923853,
+      "roc_auc": 0.9967780002019346,
+      "confusion_matrix": [
+        [
+          72346,
+          1252
+        ],
+        [
+          1811,
+          57854
+        ]
+      ],
+      "epochs_completed": 20,
+      "batch_size": 256,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "device": "CPU (stable mode)"
+    }
+  }
+}

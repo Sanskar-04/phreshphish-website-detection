@@ -1,0 +1,8 @@
+streamlit==1.45.1
+numpy>=1.26,<2.0
+pandas>=2.2,<3.0
+scikit-learn==1.9.1
+joblib>=1.4,<2.0
+opencv-python-headless>=4.10,<5.0
+xgboost>=2.1,<4.0
+catboost>=1.2,<2.0

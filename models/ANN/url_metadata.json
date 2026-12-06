@@ -1,0 +1,41 @@
+{
+  "version": "phreshphish_ann_v1",
+  "experiment": "URL",
+  "feature_names": [
+    "digit_count",
+    "dot_count",
+    "external_domain_count",
+    "has_at_symbol",
+    "has_double_slash_path",
+    "has_ip_address",
+    "hostname_digit_ratio",
+    "hostname_entropy",
+    "hostname_has_dash",
+    "hostname_length",
+    "https_flag",
+    "https_token_in_host",
+    "hyphen_count",
+    "path_length",
+    "path_segment_count",
+    "percent_encoded_count",
+    "port_present",
+    "query_length",
+    "query_param_count",
+    "special_char_count",
+    "subdomain_count",
+    "underscore_count",
+    "url_digit_ratio",
+    "url_entropy",
+    "url_length",
+    "www_present",
+    "has_punycode",
+    "is_shortener"
+  ],
+  "feature_count": 28,
+  "algorithm": "ANN",
+  "batch_size": 256,
+  "hidden_layers": [
+    128,
+    64
+  ]
+}

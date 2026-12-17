@@ -1,0 +1,31 @@
+{
+  "features": [
+    "anchor_count",
+    "button_count",
+    "comment_count",
+    "css_count",
+    "email_input_count",
+    "empty_anchor_count",
+    "favicon_present",
+    "form_count",
+    "heading_count",
+    "hidden_input_count",
+    "html_length",
+    "iframe_count",
+    "image_count",
+    "input_count",
+    "javascript_link_count",
+    "link_count",
+    "list_count",
+    "mailto_count",
+    "meta_description_length",
+    "meta_keyword_count",
+    "paragraph_count",
+    "password_input_count",
+    "script_count",
+    "table_count",
+    "text_length",
+    "title_length"
+  ],
+  "label_column": "label"
+}

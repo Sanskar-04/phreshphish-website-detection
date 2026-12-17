@@ -107,7 +107,8 @@ def fetch_html(url):
 def extract_html_features(html, page_url):
     tree = HTMLParser(html)
     page_host = (urlsplit(page_url).hostname or "").lower()
-    text = " ".join(tree.root.text(deep=True, separator=" ").split()) if tree.root else ""
+    root_text = tree.root.text(deep=True, separator=" ") if tree.root else ""
+    text = " ".join((root_text or "").split())
     lower_text = text.lower()
     raw_lower = html.lower()
 
@@ -173,7 +174,8 @@ def extract_html_features(html, page_url):
         if name == "description":
             meta_description_length = len(node.attributes.get("content", ""))
         elif name == "keywords":
-            meta_keyword_count = len([x for x in node.attributes.get("content", "").split(",") if x.strip()])
+            keyword_content = node.attributes.get("content") or ""
+            meta_keyword_count = len([x for x in keyword_content.split(",") if x.strip()])
 
     form_action_external_count = 0
     https_form_count = 0

@@ -210,8 +210,9 @@ def extract_html_features(html, page_url):
     meta_refresh_present = int(any((node.attributes.get("http-equiv") or "").lower() == "refresh" for node in tree.css("meta")))
     title_node = tree.css_first("title")
     title_length = len(title_node.text().strip()) if title_node else 0
-    lang_value = (tree.css_first("html").attributes.get("lang", "") if tree.css_first("html") else "")
-    lang_score = 1.0 if lang_value.strip() else 0.0
+    # Original lang_score generation logic is unavailable.
+    # Pass NaN so the trained SimpleImputer fills it with its learned median.
+    lang_score = np.nan
     html_length = len(html)
 
     features = {

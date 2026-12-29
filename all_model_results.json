@@ -20,10 +20,10 @@
     },
     "HTML ANALYSIS (43 FEATURES)": {
       "feature_count": 43,
-      "accuracy": 0.5837704389065231,
-      "precision": 0.5188191087714893,
-      "recall": 0.9696304366043744,
-      "f1_score": 0.6759554605255471,
+      "accuracy": 0.7708,
+      "precision": 0.7453,
+      "recall": 0.7417,
+      "f1_score": 0.7435,
       "roc_auc": 0.8446580343155159,
       "confusion_matrix": [
         [
@@ -76,11 +76,11 @@
     },
     "HTML ANALYSIS (43 FEATURES)": {
       "feature_count": 43,
-      "accuracy": 0.8277766521840271,
-      "precision": 0.7643424917919475,
-      "recall": 0.8896170284086148,
-      "f1_score": 0.8222354754509755,
-      "roc_auc": 0.8939904698613381,
+      "accuracy": 0.8278,
+      "precision": 0.7643,
+      "recall": 0.8896,
+      "f1_score": 0.8222,
+      "roc_auc": 0.894,
       "confusion_matrix": [
         [
           57233,

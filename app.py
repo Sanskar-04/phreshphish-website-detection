@@ -524,11 +524,7 @@ def predict_html(html, page_url):
 
 
 def show_html_evaluation(results):
-    st.subheader("Previous Five Models – HTML Evaluation (43 Features)")
-    st.caption(
-        "Historical comparison from the earlier 43-feature HTML experiment. "
-        "These metrics are not the evaluation scores of the new 26-feature ANN."
-    )
+    st.subheader("HTML Evaluation")
 
     rows = []
     confusion_rows = []
@@ -578,7 +574,6 @@ def show_html_evaluation(results):
 
 
 st.title("QR Code and HTML-Based Phishing Detection")
-st.caption("Live prediction: saved ANN trained on 26 HTML features.")
 st.markdown("### Upload QR Code")
 uploaded_qr = st.file_uploader("Choose a QR code image", type=["png", "jpg", "jpeg"], help="Upload an image containing a website URL QR code.")
 

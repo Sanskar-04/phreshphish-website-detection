@@ -40,11 +40,11 @@ HTML_FEATURES = MODEL_FEATURES
 
 
 MODEL_NAMES = {
-    "Gaussian_Naive_Bayes": "Gaussian Naive Bayes",
-    "Linear_SVM": "Linear SVM",
     "XGBoost": "XGBoost",
     "CatBoost": "CatBoost",
     "ANN": "ANN",
+    "Linear_SVM": "Linear SVM",
+    "Gaussian_Naive_Bayes": "Gaussian Naive Bayes",
 }
 HTML_RESULT_KEY = "HYBRID ANALYSIS (71 FEATURES)"
 
